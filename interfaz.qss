@@ -1,0 +1,51 @@
+QWidget {
+    background: #fafcfb;
+    color: #173b38;
+    font-family: "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 500;
+}
+QLabel#logo { background: #006653; border-radius: 14px; }
+QLabel#brand { color: #42645e; font-size: 17px; }
+QLabel#title { font-size: 32px; font-weight: 700; }
+QLabel#heading { font-size: 28px; font-weight: 700; }
+QLabel#detail { font-size: 21px; color: #385853; }
+QLabel#warning { color: #a73020; }
+QPushButton, QLineEdit, QComboBox {
+    background: white;
+    border: 2px solid #96aba6;
+    border-radius: 8px;
+    padding: 0 14px;
+    selection-background-color: #006653;
+    selection-color: white;
+}
+QLineEdit { font-weight: 400; placeholder-text-color: #59726f; }
+QPushButton:hover, QComboBox:hover { background: #f0f6f5; border-color: #33685f; }
+QPushButton:checked { background: #d7f2e9; border-color: #006653; font-weight: 700; }
+QPushButton#tab { border-color: transparent; background: #e9efee; }
+QPushButton#tab:checked { color: white; background: #174942; }
+QPushButton#tab:hover:!checked { background: #dfebe8; }
+QPushButton#primary {
+    background: #006653;
+    border-color: #006653;
+    color: white;
+    min-height: 58px;
+    font-size: 22px;
+    font-weight: 700;
+}
+QPushButton#primary:hover { background: #005445; }
+QPushButton#folder { border-color: transparent; background: transparent; color: #175e52; }
+QPushButton#folder:hover { background: #e7f2ef; }
+QPushButton:pressed { background: #cae6de; }
+QPushButton:disabled { color: #586965; background: #e9efee; }
+QPushButton:focus, QComboBox:focus, QLineEdit:focus { border: 3px solid #1464c3; }
+QPushButton#tab:focus, QPushButton#primary:focus, QPushButton#folder:focus {
+    border: 3px solid #1464c3;
+}
+QComboBox::drop-down { width: 52px; border: none; }
+QComboBox::down-arrow { image: url("@icons/chevron-down.svg"); width: 26px; height: 26px; }
+QListView { background: white; outline: none; border: 1px solid #96aba6; }
+QListView::item { min-height: 44px; padding-left: 12px; }
+QListView::item:selected, QListView::item:hover { color: white; background: #006653; }
+QProgressBar { border: none; border-radius: 6px; background: #deebe7; }
+QProgressBar::chunk { background: #006653; border-radius: 6px; }

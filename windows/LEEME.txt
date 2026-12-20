@@ -1,0 +1,16 @@
+BUSCAR PROPIEDADES
+Windows de 64 bits (x64)
+
+1. Haz clic derecho sobre el ZIP y elige "Extraer todo".
+2. En la carpeta extraída, abre "Buscar propiedades.exe" con doble clic.
+3. Elige casas o departamentos y una comuna, o selecciona "Con enlace".
+4. Pulsa "Buscar y crear Excel". Al terminar, pulsa "Abrir Excel".
+
+Las planillas quedan en Documentos > Buscar propiedades > Resultados.
+También puedes abrir esa carpeta desde el botón de la ventana.
+
+Necesitas internet y Google Chrome o Microsoft Edge. No necesitas instalar
+Python. Para ver la planilla, utiliza Excel u otro programa que abra .xlsx.
+
+Deja el programa junto a la carpeta "archivos". Para abrirlo desde el
+escritorio, crea un acceso directo al ejecutable en lugar de moverlo.

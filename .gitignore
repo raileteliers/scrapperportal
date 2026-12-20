@@ -1,0 +1,8 @@
+__pycache__/
+.uf_cache.json
+checkpoint_properties_*.json
+properties_*.xlsx
+debug_playwright.html
+captcha_or_block.png
+Resultados/
+Buscar propiedades Windows.zip

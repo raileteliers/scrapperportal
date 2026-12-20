@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>BuscarPropiedades</string>
+    <key>CFBundleIdentifier</key>
+    <string>cl.scrapperportal.buscar</string>
+    <key>CFBundleName</key>
+    <string>Buscar propiedades</string>
+    <key>CFBundleIconFile</key>
+    <string>Casa.icns</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleVersion</key>
+    <string>2</string>
+    <key>LSRequiresNativeExecution</key>
+    <true/>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>
